@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Meu Treino ME200",
+  "short_name": "Treino ME200",
+  "description": "Plano de treino de 12 semanas para a estação ME200, com exercícios em 3D, cargas, cardápio, água, sono e evolução. Funciona sem internet.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e4a57",
+  "theme_color": "#f4efec",
+  "categories": ["health", "fitness"],
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icones/icone-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
